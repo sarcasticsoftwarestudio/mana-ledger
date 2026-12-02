@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-01 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-02 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 115 superdrops/standalones · 403 drops · 2838 printings (2149 drop-mapped, 106 foil-backfilled)
+// 115 superdrops/standalones · 403 drops · 2839 printings (2149 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -2742,6 +2742,7 @@ const SL_SCRYFALL_TO_NAME = {
   "007b8395-2725-4eb8-9e44-c7eb419fd319": "Cryptic Command",
   "00b1139d-e87c-415d-be20-d4d31480ebdc": "Inspiring Vantage",
   "00b33e71-ef08-4aeb-bca2-a2a4a43c2e0d": "Ajani, the Greathearted",
+  "012c7eda-59d5-4ba7-9e03-09e6af4fb7cf": "Idolized",
   "0149b45d-b7d4-46bf-ba3a-5137e93ea607": "Minsc & Boo, Timeless Heroes",
   "0150e5a9-99d8-4d81-be9c-3a8e98a41758": "Solitude",
   "01550676-3659-47d7-9a47-67c31438ec09": "Mountain",
@@ -5583,6 +5584,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "007b8395-2725-4eb8-9e44-c7eb419fd319": "905",
   "00b1139d-e87c-415d-be20-d4d31480ebdc": "1375",
   "00b33e71-ef08-4aeb-bca2-a2a4a43c2e0d": "520",
+  "012c7eda-59d5-4ba7-9e03-09e6af4fb7cf": "7193",
   "0149b45d-b7d4-46bf-ba3a-5137e93ea607": "879",
   "0150e5a9-99d8-4d81-be9c-3a8e98a41758": "7004",
   "01550676-3659-47d7-9a47-67c31438ec09": "1471",
