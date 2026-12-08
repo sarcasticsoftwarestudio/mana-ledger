@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-03 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-08 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 115 superdrops/standalones · 403 drops · 2839 printings (2149 drop-mapped, 106 foil-backfilled)
+// 115 superdrops/standalones · 403 drops · 2841 printings (2149 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -3235,6 +3235,7 @@ const SL_SCRYFALL_TO_NAME = {
   "2b7f7699-caf5-4fc8-a4e5-13a3d992639d": "Cultivate",
   "2bc7280c-8136-4ac3-b2d6-6679e13b0470": "All Is Dust",
   "2bdd502a-2c3e-4f4f-a206-4bccf175ca11": "Persistent Petitioners",
+  "2be2b832-95fc-407e-8c11-4b4a3a170188": "Idolized",
   "2bf2da97-3331-4614-b4ff-f03d061500a7": "Fire Covenant",
   "2c51a722-633c-4325-ab50-633cebbb5cd9": "Kezzerdrix",
   "2c71926c-678a-491a-9929-c5b77f2a3de9": "Sensei's Divining Top",
@@ -4841,6 +4842,7 @@ const SL_SCRYFALL_TO_NAME = {
   "bdf3c11f-cd3e-4164-84a2-db8b26e12591": "Soul-Scar Mage",
   "be0481ee-a028-436d-a4f8-a43720d1e542": "Rootbound Crag",
   "be11af2c-ced6-4da7-a56c-60cef97b7fbb": "The Reaver Cleaver",
+  "be21dd2e-64a9-440e-ac53-1827c39aee6d": "Idolized",
   "be293048-1df6-4df4-869c-b3b19534b35b": "Inferno Titan",
   "be97f18f-84f7-4ef5-b99e-267d6e7981e8": "Questing Phelddagrif",
   "bea44c06-900d-41b8-88fa-c1bede6ce757": "Reassembling Skeleton",
@@ -6077,6 +6079,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "2b7f7699-caf5-4fc8-a4e5-13a3d992639d": "2679",
   "2bc7280c-8136-4ac3-b2d6-6679e13b0470": "268",
   "2bdd502a-2c3e-4f4f-a206-4bccf175ca11": "599",
+  "2be2b832-95fc-407e-8c11-4b4a3a170188": "7194",
   "2bf2da97-3331-4614-b4ff-f03d061500a7": "271",
   "2c51a722-633c-4325-ab50-633cebbb5cd9": "826",
   "2c71926c-678a-491a-9929-c5b77f2a3de9": "2131",
@@ -7683,6 +7686,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "bdf3c11f-cd3e-4164-84a2-db8b26e12591": "2039",
   "be0481ee-a028-436d-a4f8-a43720d1e542": "459",
   "be11af2c-ced6-4da7-a56c-60cef97b7fbb": "2095",
+  "be21dd2e-64a9-440e-ac53-1827c39aee6d": "7192",
   "be293048-1df6-4df4-869c-b3b19534b35b": "224",
   "be97f18f-84f7-4ef5-b99e-267d6e7981e8": "672",
   "bea44c06-900d-41b8-88fa-c1bede6ce757": "1406",
