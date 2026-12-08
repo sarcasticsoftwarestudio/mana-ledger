@@ -12,6 +12,8 @@ user-facing: what changed, not how.
 
 ## [Unreleased]
 
+## [1.8.2] - 2026-12-08
+
 ### Fixed
 - **Secret Lair release dates and prices stopped updating for some drops.** A change to the MTG Wiki's formatting meant about 60 drops that aren't part of a Superdrop (for example Marvel's Deadpool and The Walking Dead) were skipped, so their release dates and prices stopped updating. Mana Ledger reads the new format now, and the rest of the wiki data updates normally again.
 
