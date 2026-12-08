@@ -38,10 +38,14 @@ export function parseDropSeriesWikitext(wt) {
   const rows = [];
   let dropCells = 0;                 // rows whose drop cell is an italic link — the coverage denominator
   for (const raw of body.split(/\n\|-/).slice(1)) {
-    if (/''\[\[/.test(raw)) dropCells++;
+    if (/''(\[\[|\{\{series link\|)/.test(raw)) dropCells++;
     // mtg.wiki (Oct 2026) swapped {{SLD|X}} for {{series|Secret Lair Drop Series: X}} (and SLC likewise) —
     // fold the new form back into the old so the matchers below handle both.
+    // mtg.wiki (Dec 2026) also swapped bare standalone links [[Secret Lair Drop Series: X]] for
+    // {{series link|Secret Lair Drop Series: X}} (and Commander Deck likewise) — fold those back too.
     const block = raw
+      .replace(/\{\{series link\|\s*Secret Lair Drop Series:\s*([^|}]+)\}\}/g, '[[Secret Lair Drop Series: $1]]')
+      .replace(/\{\{series link\|\s*Secret Lair Commander Deck:\s*([^|}]+)\}\}/g, '{{SLC|$1}}')
       .replace(/\{\{series\|\s*Secret Lair Drop Series:\s*/g, '{{SLD|')
       .replace(/\{\{series\|\s*Secret Lair Commander Deck:\s*/g, '{{SLC|');
     let superdrop = null, drop = null, m;
