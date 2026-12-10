@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-09 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-10 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 115 superdrops/standalones · 403 drops · 2841 printings (2149 drop-mapped, 106 foil-backfilled)
+// 115 superdrops/standalones · 403 drops · 2844 printings (2149 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -3473,6 +3473,7 @@ const SL_SCRYFALL_TO_NAME = {
   "40be25fe-0b66-4b1e-ade0-8283f633fa8e": "Claim the Firstborn",
   "40fc6412-df1c-4bfa-842b-8c3a6f14e19d": "Swan Song",
   "410bf6b3-885a-41cf-97f7-2e942922a4ec": "Goreclaw, Terror of Qal Sisma",
+  "410f50dd-9857-4078-8bf6-38a191a99949": "Hazezon, Shaper of Sand",
   "4156e1cc-ee40-4753-adf8-47b948cf7eb8": "Seize the Spotlight",
   "416c257d-ad28-4029-bb45-324bf262d1e5": "Botanical Sanctum",
   "41774567-35e8-462d-a463-0150c039521a": "Borne Upon a Wind",
@@ -3652,6 +3653,7 @@ const SL_SCRYFALL_TO_NAME = {
   "516e467e-7dec-451f-b5c7-b15a357553ae": "Magma Sliver",
   "517e84d2-2685-4b41-a06b-9d54e9d3d725": "Shattergang Brothers",
   "519e3161-5048-47c6-b803-fb46ff5a4e4b": "Beacon of Tomorrows",
+  "51b93788-58fb-464b-b6f3-a08d99a7b7d3": "Persist",
   "51ce5e5d-2be2-4cf1-8011-a3c79bf8a573": "Nylea, God of the Hunt",
   "51d25ead-70d6-4abd-b611-6c94ce042c89": "Mountain",
   "5200d01f-7cb6-47e0-8dd8-0b5f901fb66f": "Soul-Guide Lantern",
@@ -4418,6 +4420,7 @@ const SL_SCRYFALL_TO_NAME = {
   "988134ec-2610-4245-968c-52ddb1f4e62a": "Tormenting Voice",
   "9894ec2c-e5c2-42a5-b44a-76ec02684171": "Mountain",
   "98a229f0-3cca-4c2a-8cb5-064040eece72": "Sliver Legion",
+  "98c6c15b-6267-4c5b-a61d-50a49b4cb906": "Endless Sands",
   "98e44ae7-3363-45e9-970e-5789e7721305": "Deafening Silence",
   "9904ef62-3328-4474-a3b4-21428fb9d911": "Mycosynth Lattice",
   "9909f625-93fc-40e0-afcd-9c231a473d5b": "Return of the Wildspeaker",
@@ -6317,6 +6320,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "40be25fe-0b66-4b1e-ade0-8283f633fa8e": "2837",
   "40fc6412-df1c-4bfa-842b-8c3a6f14e19d": "91",
   "410bf6b3-885a-41cf-97f7-2e942922a4ec": "1229",
+  "410f50dd-9857-4078-8bf6-38a191a99949": "7211",
   "4156e1cc-ee40-4753-adf8-47b948cf7eb8": "7044",
   "416c257d-ad28-4029-bb45-324bf262d1e5": "1376",
   "41774567-35e8-462d-a463-0150c039521a": "2228",
@@ -6496,6 +6500,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "516e467e-7dec-451f-b5c7-b15a357553ae": "641",
   "517e84d2-2685-4b41-a06b-9d54e9d3d725": "1315★",
   "519e3161-5048-47c6-b803-fb46ff5a4e4b": "1497★",
+  "51b93788-58fb-464b-b6f3-a08d99a7b7d3": "7210",
   "51ce5e5d-2be2-4cf1-8011-a3c79bf8a573": "80",
   "51d25ead-70d6-4abd-b611-6c94ce042c89": "564",
   "5200d01f-7cb6-47e0-8dd8-0b5f901fb66f": "871",
@@ -7262,6 +7267,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "988134ec-2610-4245-968c-52ddb1f4e62a": "2334",
   "9894ec2c-e5c2-42a5-b44a-76ec02684171": "567",
   "98a229f0-3cca-4c2a-8cb5-064040eece72": "1149",
+  "98c6c15b-6267-4c5b-a61d-50a49b4cb906": "7213",
   "98e44ae7-3363-45e9-970e-5789e7721305": "1219",
   "9904ef62-3328-4474-a3b4-21428fb9d911": "1434",
   "9909f625-93fc-40e0-afcd-9c231a473d5b": "921",
