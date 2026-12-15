@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-11 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-15 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 115 superdrops/standalones · 403 drops · 2844 printings (2149 drop-mapped, 106 foil-backfilled)
+// 115 superdrops/standalones · 403 drops · 2845 printings (2149 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -4694,6 +4694,7 @@ const SL_SCRYFALL_TO_NAME = {
   "afb59eef-385b-4a9d-b70c-952387b30310": "Plains",
   "afd3abf1-7641-4f5f-99d3-0c9ae65ba5fe": "Vaevictis Asmadi",
   "afdc2b0b-9e39-46fc-83f6-472cb0837682": "Elvish Reclaimer",
+  "afe5552e-6228-44c2-ae49-171e7f0ea957": "Loxodon Warhammer",
   "afee11ea-213d-4f71-b3bf-a136b8de700d": "Lightning Strike",
   "b01b0d7f-5184-4651-a83d-14c27c8bb1bc": "Heirloom Blade",
   "b02d24e9-5c4d-490b-aa1a-082f8a176937": "Brainstorm",
@@ -7541,6 +7542,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "afb59eef-385b-4a9d-b70c-952387b30310": "390",
   "afd3abf1-7641-4f5f-99d3-0c9ae65ba5fe": "1070",
   "afdc2b0b-9e39-46fc-83f6-472cb0837682": "2015",
+  "afe5552e-6228-44c2-ae49-171e7f0ea957": "919",
   "afee11ea-213d-4f71-b3bf-a136b8de700d": "724",
   "b01b0d7f-5184-4651-a83d-14c27c8bb1bc": "372",
   "b02d24e9-5c4d-490b-aa1a-082f8a176937": "7016",
