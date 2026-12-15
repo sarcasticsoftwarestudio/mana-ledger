@@ -78,11 +78,34 @@ for (const e of drops.values()) {
 }
 
 // ── Wiki: normName -> [{ superdrop, date, lo, hi }] (collisions kept as array) ─
-const wt = fs.readFileSync(path.join(CACHE, 'mtgwiki-dropseries.wikitext'), 'utf8');
+// mtg.wiki is optional: since Dec 2026 it sits behind a Cloudflare bot challenge
+// (HTTP 403) for automated clients. When the wikitext wasn't fetched, the grouping
+// is rebuilt from the committed baseline's SL_SUPERDROPS instead, so known drops
+// keep their superdrop and only brand-new drops fall to the release-month table.
+const WIKI_FILE = path.join(CACHE, 'mtgwiki-dropseries.wikitext');
+const wikiAvailable = fs.existsSync(WIKI_FILE) && fs.readFileSync(WIKI_FILE, 'utf8').includes('=Drop list=');
+const wt = wikiAvailable ? fs.readFileSync(WIKI_FILE, 'utf8') : '';
 const body = wt.slice(wt.indexOf('=Drop list='), wt.indexOf('====Artist Series===='));
 const wiki = new Map();
 const wikiRows = [];
-for (const raw of body.split(/\n\|-/)) {
+if (!wikiAvailable) {
+  const base = fs.readFileSync(path.join(__dirname, '..', '..', 'src', 'renderer', 'secretlair.js'), 'utf8');
+  const lit = base.match(/const SL_SUPERDROPS = (\[[\s\S]*?\n\]);/);
+  if (!lit) throw new Error('baseline SL_SUPERDROPS not found in secretlair.js');
+  const baseline = new Function(`return ${lit[1]};`)(); // our own generated literal
+  for (const s of baseline) {
+    const standalone = s.drops.length === 1 && s.drops[0] === s.superdrop; // emit names standalones after the drop
+    for (const drop of s.drops) {
+      const row = { drop, superdrop: standalone ? null : s.superdrop, date: s.date ? `${s.date}-01` : null, lo: null, hi: null };
+      wikiRows.push(row);
+      const k = norm(drop);
+      if (!wiki.has(k)) wiki.set(k, []);
+      wiki.get(k).push(row);
+    }
+  }
+  console.log(`mtg.wiki unavailable — grouping carried forward from the baseline (${wikiRows.length} drops)`);
+}
+for (const raw of (wikiAvailable ? body.split(/\n\|-/) : [])) {
   // mtg.wiki (Oct 2026) swapped {{SLD|X}} for {{series|Secret Lair Drop Series: X}} (and SLC likewise) —
   // fold the new form back into the old so the matchers below handle both.
   // mtg.wiki (Dec 2026) also swapped bare standalone links [[Secret Lair Drop Series: X]] for
@@ -161,6 +184,7 @@ const staleWiki = wikiRows.filter((r) => !usedRows.has(r));
 
 const R = [];
 R.push('# Secret Lair superdrop grouping — report', '');
+if (!wikiAvailable) R.push('> ⚠️ mtg.wiki could not be fetched this run. Grouping for known drops was carried forward from the committed baseline; "wiki" below means "baseline".', '');
 R.push(`- MTGJSON drops: **${drops.size}**`);
 R.push(`- Resolved via wiki: **${wikiResolved}**   ·   via release-month (2025+/Dec2019): **${monthResolved.length}**`);
 R.push(`- Superdrops + standalones: **${superdrops.length}**`);
