@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-18 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-19 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 116 superdrops/standalones · 406 drops · 2862 printings (2166 drop-mapped, 106 foil-backfilled)
+// 116 superdrops/standalones · 406 drops · 2863 printings (2166 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -3083,6 +3083,7 @@ const SL_SCRYFALL_TO_NAME = {
   "1bfad54e-5a68-4952-9001-c8e9f7c5b72c": "Hullbreaker Horror",
   "1c0ca3bd-da1d-46ce-843a-cc583b3ecda9": "Sphinx of the Second Sun",
   "1c274214-9cef-4b0c-971d-43f0f17d73ed": "Phyrexian Unlife",
+  "1c2f9c66-2332-4543-aaf3-087b0f3059b7": "Idolized",
   "1c30638e-d094-4e50-8656-f6980b102781": "Vilis, Broker of Blood",
   "1ca6ea13-b393-4d35-a2c8-3b1c560561b2": "Bloodsoaked Champion",
   "1cb24ee5-cea5-4eba-a049-d9dc817a88a3": "Cabal Stronghold",
@@ -5948,6 +5949,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "1bfad54e-5a68-4952-9001-c8e9f7c5b72c": "2336",
   "1c0ca3bd-da1d-46ce-843a-cc583b3ecda9": "1720",
   "1c274214-9cef-4b0c-971d-43f0f17d73ed": "1213",
+  "1c2f9c66-2332-4543-aaf3-087b0f3059b7": "7197",
   "1c30638e-d094-4e50-8656-f6980b102781": "1567",
   "1ca6ea13-b393-4d35-a2c8-3b1c560561b2": "1440",
   "1cb24ee5-cea5-4eba-a049-d9dc817a88a3": "1443",
