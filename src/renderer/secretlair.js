@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-19 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-20 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 116 superdrops/standalones · 406 drops · 2863 printings (2166 drop-mapped, 106 foil-backfilled)
+// 116 superdrops/standalones · 406 drops · 2864 printings (2166 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -3372,6 +3372,7 @@ const SL_SCRYFALL_TO_NAME = {
   "35e8a326-4438-45f5-8695-a9d85a2858fe": "Unbound Flourishing",
   "35f229b2-5246-4399-8468-eb030842a17b": "Magda, Brazen Outlaw",
   "35f3f243-927d-4b84-87cd-43c48f6c371a": "Marchesa, the Black Rose",
+  "36151d9e-7145-4cfd-bebc-9590866a6aad": "Idolized",
   "36168640-0708-4d51-bc8e-d32e24ae095a": "Talisman of Hierarchy",
   "362b72b5-4f63-43e2-bd09-4398b6aef5f3": "Eternal Witness",
   "36333600-7c9c-4dc2-ba5a-dacd039716ea": "Arcane Signet",
@@ -6238,6 +6239,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "35e8a326-4438-45f5-8695-a9d85a2858fe": "1331",
   "35f229b2-5246-4399-8468-eb030842a17b": "1688",
   "35f3f243-927d-4b84-87cd-43c48f6c371a": "1452",
+  "36151d9e-7145-4cfd-bebc-9590866a6aad": "7195",
   "36168640-0708-4d51-bc8e-d32e24ae095a": "1057",
   "362b72b5-4f63-43e2-bd09-4398b6aef5f3": "1522",
   "36333600-7c9c-4dc2-ba5a-dacd039716ea": "1641★",
