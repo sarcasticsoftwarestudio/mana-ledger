@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-20 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-21 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 116 superdrops/standalones · 406 drops · 2864 printings (2166 drop-mapped, 106 foil-backfilled)
+// 116 superdrops/standalones · 406 drops · 2868 printings (2166 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -2917,6 +2917,7 @@ const SL_SCRYFALL_TO_NAME = {
   "0d21476a-6112-4f2a-b87e-e4aea514dcc7": "Plains",
   "0d354e2c-b83d-47f2-a8c4-0234ea9ef5bf": "Nomad Outpost",
   "0d4c4b20-8cab-43fe-9f77-dd35eaf56e57": "Shoot the Sheriff",
+  "0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac": "Palace Jailer",
   "0d9b8502-0bcf-4310-95a3-a9f3320b6439": "Scattered Groves",
   "0da4d5c0-7ad2-446d-b49e-5ee446bb23cd": "Island",
   "0db4cf09-8cf0-4aa7-8bfe-fe600352032d": "Myr Battlesphere",
@@ -4771,6 +4772,7 @@ const SL_SCRYFALL_TO_NAME = {
   "b40f7528-5162-4454-afa8-9ecb912d7ec7": "Alela, Artful Provocateur",
   "b4241fbb-9874-4c6b-baa7-62527bc24991": "Poison-Tip Archer",
   "b436e594-ec27-465d-a570-7645ddbbc2f7": "Elesh Norn, Grand Cenobite",
+  "b43c909d-fb92-43c9-8978-afd64e75314f": "Idolized",
   "b43da6f6-fe15-41d3-932d-4ec3d16cc0b2": "Plains",
   "b459b25c-647b-4353-932e-f590f26ab973": "Shalai, Voice of Plenty",
   "b487e4c0-1135-46f4-807d-cab3f1743132": "Island",
@@ -4781,6 +4783,7 @@ const SL_SCRYFALL_TO_NAME = {
   "b5558bc8-31b8-4a83-8bd2-362f4e7be69d": "Rampant Growth",
   "b571077e-a4a5-4442-99d9-558a4ffe55e9": "Ancient Bronze Dragon",
   "b58751c9-6b6b-4650-80b3-a72be558ad26": "Plague Engineer",
+  "b58d5a99-1fab-430d-b80a-62bf691d2e37": "Idolized",
   "b58e931a-d4dd-4705-ae31-89c0aecbf192": "Simic Signet",
   "b5b21456-fd9f-4e47-b2f6-6d661718c6e3": "Wanderwine Hub",
   "b5bec40e-d97b-4d13-a77f-128baf4cca14": "Nature's Lore",
@@ -5313,6 +5316,7 @@ const SL_SCRYFALL_TO_NAME = {
   "e652ea0d-1ac8-4287-b8d7-7c9a53e5a2d6": "Regrowth",
   "e65a0c1e-97f7-440c-be96-0adf5003bc52": "Heroic Intervention",
   "e6748788-496c-42b4-9f68-e0bd5692b511": "Serra the Benevolent",
+  "e67c835a-a232-44ff-8d51-621d52d1210f": "Idolized",
   "e697d90f-3553-4f2e-9b30-b04e6dcd6de4": "Stony Silence",
   "e69db7d6-80fd-4832-b9f4-47eb4aab54e6": "Mother of Runes",
   "e6a16012-702d-4cf3-81cc-5390f45807c1": "Arcane Heist",
@@ -5784,6 +5788,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "0d21476a-6112-4f2a-b87e-e4aea514dcc7": "544",
   "0d354e2c-b83d-47f2-a8c4-0234ea9ef5bf": "465",
   "0d4c4b20-8cab-43fe-9f77-dd35eaf56e57": "7166",
+  "0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac": "7142",
   "0d9b8502-0bcf-4310-95a3-a9f3320b6439": "2523",
   "0da4d5c0-7ad2-446d-b49e-5ee446bb23cd": "47",
   "0db4cf09-8cf0-4aa7-8bfe-fe600352032d": "2097",
@@ -7638,6 +7643,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "b40f7528-5162-4454-afa8-9ecb912d7ec7": "1630",
   "b4241fbb-9874-4c6b-baa7-62527bc24991": "788",
   "b436e594-ec27-465d-a570-7645ddbbc2f7": "209",
+  "b43c909d-fb92-43c9-8978-afd64e75314f": "7196",
   "b43da6f6-fe15-41d3-932d-4ec3d16cc0b2": "545",
   "b459b25c-647b-4353-932e-f590f26ab973": "2433",
   "b487e4c0-1135-46f4-807d-cab3f1743132": "552",
@@ -7648,6 +7654,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "b5558bc8-31b8-4a83-8bd2-362f4e7be69d": "1370",
   "b571077e-a4a5-4442-99d9-558a4ffe55e9": "2487",
   "b58751c9-6b6b-4650-80b3-a72be558ad26": "1215",
+  "b58d5a99-1fab-430d-b80a-62bf691d2e37": "7198",
   "b58e931a-d4dd-4705-ae31-89c0aecbf192": "295",
   "b5b21456-fd9f-4e47-b2f6-6d661718c6e3": "1324",
   "b5bec40e-d97b-4d13-a77f-128baf4cca14": "867",
@@ -8180,6 +8187,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "e652ea0d-1ac8-4287-b8d7-7c9a53e5a2d6": "7075",
   "e65a0c1e-97f7-440c-be96-0adf5003bc52": "1872",
   "e6748788-496c-42b4-9f68-e0bd5692b511": "1252",
+  "e67c835a-a232-44ff-8d51-621d52d1210f": "7199",
   "e697d90f-3553-4f2e-9b30-b04e6dcd6de4": "2554",
   "e69db7d6-80fd-4832-b9f4-47eb4aab54e6": "299",
   "e6a16012-702d-4cf3-81cc-5390f45807c1": "2567",
