@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-21 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-22 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 116 superdrops/standalones · 406 drops · 2868 printings (2166 drop-mapped, 106 foil-backfilled)
+// 116 superdrops/standalones · 406 drops · 2869 printings (2166 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -5140,6 +5140,7 @@ const SL_SCRYFALL_TO_NAME = {
   "d5f7a626-7b6b-41ba-a0f5-3aefe511b267": "Liliana Vess // Liliana Vess",
   "d60f9528-f99e-4203-8985-21963e12bba7": "True Love's Kiss",
   "d618c6b2-6ca2-4584-9926-b1d184c144bd": "Thespian's Stage",
+  "d618f5d6-8133-4c3a-a558-04be1c3854b2": "Soul Warden",
   "d63ec575-5261-41a1-94cc-9da6d8cf4e54": "Ice-Fang Coatl",
   "d65a3a8b-ebf8-4e51-8b57-5b14e5cb7abb": "Vikya, Scorching Stalwart",
   "d65f7c03-647f-4e5a-98b1-1faa3d330e7b": "Forest",
@@ -8011,6 +8012,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "d5f7a626-7b6b-41ba-a0f5-3aefe511b267": "1455",
   "d60f9528-f99e-4203-8985-21963e12bba7": "2612",
   "d618c6b2-6ca2-4584-9926-b1d184c144bd": "1607",
+  "d618f5d6-8133-4c3a-a558-04be1c3854b2": "7146",
   "d63ec575-5261-41a1-94cc-9da6d8cf4e54": "171",
   "d65a3a8b-ebf8-4e51-8b57-5b14e5cb7abb": "429",
   "d65f7c03-647f-4e5a-98b1-1faa3d330e7b": "690",
