@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-24 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-25 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 116 superdrops/standalones · 406 drops · 2869 printings (2166 drop-mapped, 106 foil-backfilled)
+// 116 superdrops/standalones · 406 drops · 2872 printings (2166 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -3408,6 +3408,7 @@ const SL_SCRYFALL_TO_NAME = {
   "38a6a22e-f317-4858-b0eb-0d98409cf3f2": "Lotus Petal",
   "38afc2f2-29d2-413d-abee-d8ad9fa85dec": "Cauldron Familiar",
   "38b54450-0d5c-4c00-9017-44702519b5d9": "Tamiyo's Safekeeping",
+  "38bb6be0-07ab-4aa8-8401-626dcfa580a6": "Solemn Simulacrum",
   "38c41b06-407e-497a-adb9-a19687fad1e8": "Inkmoth Nexus",
   "38d09b91-d4da-4e8f-a6ef-09482e09842d": "Xorn",
   "39000966-42f7-45ef-b25b-eb4b442f9c8b": "Inventors' Fair",
@@ -3631,6 +3632,7 @@ const SL_SCRYFALL_TO_NAME = {
   "4d04be88-39ff-481b-811f-d07b0a251d1d": "Searing Blaze",
   "4d227cd3-ebfe-4dd3-929a-4f8ff7c8981e": "Blightsteel Colossus // Blightsteel Colossus",
   "4d306864-1eeb-422a-a014-cb683faba096": "Relentless Rats",
+  "4d3e80f8-db8a-40ee-ba12-37a386e74869": "Thalia's Lieutenant",
   "4dbd3c6d-bae8-435f-927e-810c1723edae": "Deadeye Navigator",
   "4dc6ed00-45d3-4c5c-8d19-57334023879f": "Grazilaxx, Illithid Scholar",
   "4e15b958-237d-4705-a515-02ab2698d3bb": "Reconnaissance",
@@ -5060,6 +5062,7 @@ const SL_SCRYFALL_TO_NAME = {
   "cf2ddab9-7a84-422b-97fc-b3a101030dc3": "Pack Leader",
   "cf313ba7-d031-4dd3-aee0-36f2c4533da5": "Nightscape Familiar",
   "cf3e5f36-b024-4342-846d-2cf1d4965ca1": "Shadrix Silverquill",
+  "cf4a08b7-b6f8-4fa9-b760-c027dca2bcb1": "Voldaren Pariah // Abolisher of Bloodlines",
   "cf75f895-3481-4c21-a85f-c819613bccc3": "Akroma, Angel of Wrath",
   "cf8c12ff-036e-4eeb-95fb-7564ae728936": "Dregscape Sliver",
   "cf97573c-65e3-4eec-92af-c364c1cbceea": "Greater Good",
@@ -6280,6 +6283,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "38a6a22e-f317-4858-b0eb-0d98409cf3f2": "7031",
   "38afc2f2-29d2-413d-abee-d8ad9fa85dec": "1759",
   "38b54450-0d5c-4c00-9017-44702519b5d9": "2335",
+  "38bb6be0-07ab-4aa8-8401-626dcfa580a6": "7200",
   "38c41b06-407e-497a-adb9-a19687fad1e8": "45",
   "38d09b91-d4da-4e8f-a6ef-09482e09842d": "876",
   "39000966-42f7-45ef-b25b-eb4b442f9c8b": "1735",
@@ -6503,6 +6507,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "4d04be88-39ff-481b-811f-d07b0a251d1d": "2580",
   "4d227cd3-ebfe-4dd3-929a-4f8ff7c8981e": "1079",
   "4d306864-1eeb-422a-a014-cb683faba096": "752",
+  "4d3e80f8-db8a-40ee-ba12-37a386e74869": "7150",
   "4dbd3c6d-bae8-435f-927e-810c1723edae": "902",
   "4dc6ed00-45d3-4c5c-8d19-57334023879f": "1928",
   "4e15b958-237d-4705-a515-02ab2698d3bb": "1575★",
@@ -7932,6 +7937,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "cf2ddab9-7a84-422b-97fc-b3a101030dc3": "7056",
   "cf313ba7-d031-4dd3-aee0-36f2c4533da5": "1546",
   "cf3e5f36-b024-4342-846d-2cf1d4965ca1": "2130",
+  "cf4a08b7-b6f8-4fa9-b760-c027dca2bcb1": "743",
   "cf75f895-3481-4c21-a85f-c819613bccc3": "489",
   "cf8c12ff-036e-4eeb-95fb-7564ae728936": "631",
   "cf97573c-65e3-4eec-92af-c364c1cbceea": "1087",
