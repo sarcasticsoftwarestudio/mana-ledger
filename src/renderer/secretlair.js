@@ -1,7 +1,7 @@
 // secretlair.js — Static Secret Lair dataset (GENERATED — do not hand-edit the data blocks)
-// Regenerated 2026-12-27 by scripts/sl-build/emit-secretlair.js
+// Regenerated 2026-12-29 by scripts/sl-build/emit-secretlair.js
 // Sources: MTGJSON SLD.json (drop↔cards) · Scryfall set:sld (dates) · mtg.wiki Drop Series (grouping)
-// 116 superdrops/standalones · 406 drops · 2872 printings (2166 drop-mapped, 106 foil-backfilled)
+// 116 superdrops/standalones · 406 drops · 2875 printings (2166 drop-mapped, 106 foil-backfilled)
 // Runtime code below the data blocks is hand-maintained.
 
 const SL_SUPERDROPS = [
@@ -2951,6 +2951,7 @@ const SL_SCRYFALL_TO_NAME = {
   "10357c6f-3cc2-43c0-bfb1-7ed9eeecece1": "Culling the Weak",
   "1085dab2-a672-4133-ba35-acd56b15af1e": "Silence",
   "109bfa3d-02e0-4395-bd6e-edaad77f25f7": "Pharika, God of Affliction",
+  "10a9930b-24f1-4e4c-b207-2844bfadd140": "Stuffy Doll",
   "10adb81c-d6c1-4335-83d8-10561bbed490": "Chaos Warp",
   "10be9a82-4008-45ae-a739-fdee95e39619": "Shadow of Doubt",
   "10c7161a-6168-436a-93de-3010841d5a27": "Shelter",
@@ -3741,6 +3742,7 @@ const SL_SCRYFALL_TO_NAME = {
   "56afe767-c967-4094-8d60-165bc7d11ab1": "Forest",
   "56c7da42-cd73-443e-9f0e-d6aefe08523a": "Prince of Thralls",
   "570ecdd3-ad07-4445-9172-81a185a0d838": "Strip Mine",
+  "570f39a7-9aca-44b5-ab99-30e7fbab6ea8": "Command Tower",
   "574057d5-d4a3-4d51-9f53-830d533426b2": "Gargos, Vicious Watcher",
   "5746f057-7387-4fa9-aaaa-8f292e79036a": "Thrill of Possibility",
   "57906b54-9fea-4608-87ce-43a16b95df9a": "Eldritch Evolution",
@@ -5221,6 +5223,7 @@ const SL_SCRYFALL_TO_NAME = {
   "dcf7a304-4a45-42ed-9b1e-d36ae1963b66": "Kibo, Uktabi Prince",
   "dd0b3ace-91aa-46b7-8265-b8bc22dff5f7": "Ellie, Vengeful Hunter",
   "dd0ee2f1-d5be-4f60-a128-7011eef71f11": "Voldaren Estate",
+  "dd1a6dbd-2450-4bca-a6bd-e0e6bacd3c05": "Command Tower",
   "dd1d87e4-f51a-448f-824f-99dffd73403c": "Arcane Signet",
   "dd2c39c5-e3d1-421b-b14e-a28e6810a1d1": "Anger",
   "dd57c7f3-4ca5-45e7-9be2-c5c1c3d6ad31": "Goblin Lackey",
@@ -5826,6 +5829,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "10357c6f-3cc2-43c0-bfb1-7ed9eeecece1": "883",
   "1085dab2-a672-4133-ba35-acd56b15af1e": "2779",
   "109bfa3d-02e0-4395-bd6e-edaad77f25f7": "82",
+  "10a9930b-24f1-4e4c-b207-2844bfadd140": "7201",
   "10adb81c-d6c1-4335-83d8-10561bbed490": "823",
   "10be9a82-4008-45ae-a739-fdee95e39619": "414",
   "10c7161a-6168-436a-93de-3010841d5a27": "1587★",
@@ -6616,6 +6620,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "56afe767-c967-4094-8d60-165bc7d11ab1": "1386",
   "56c7da42-cd73-443e-9f0e-d6aefe08523a": "1549",
   "570ecdd3-ad07-4445-9172-81a185a0d838": "472",
+  "570f39a7-9aca-44b5-ab99-30e7fbab6ea8": "7176",
   "574057d5-d4a3-4d51-9f53-830d533426b2": "1329",
   "5746f057-7387-4fa9-aaaa-8f292e79036a": "1805",
   "57906b54-9fea-4608-87ce-43a16b95df9a": "1414",
@@ -8096,6 +8101,7 @@ const SL_SCRYFALL_TO_NUMBER = {
   "dcf7a304-4a45-42ed-9b1e-d36ae1963b66": "2401",
   "dd0b3ace-91aa-46b7-8265-b8bc22dff5f7": "2203",
   "dd0ee2f1-d5be-4f60-a128-7011eef71f11": "2504",
+  "dd1a6dbd-2450-4bca-a6bd-e0e6bacd3c05": "7177",
   "dd1d87e4-f51a-448f-824f-99dffd73403c": "916",
   "dd2c39c5-e3d1-421b-b14e-a28e6810a1d1": "2375",
   "dd57c7f3-4ca5-45e7-9be2-c5c1c3d6ad31": "20",
